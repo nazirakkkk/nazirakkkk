@@ -20,3 +20,8 @@
   <img src="https://skillicons.dev/icons?i=python,cs,cpp,js,ts,react,html,css,c#,unity,docker,git,github,linux,figma,vscode&perline=9" />
 </div>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nazirakkkk/nazirakkkk/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nazirakkkk/nazirakkkk/output/github-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/nazirakkkk/nazirakkkk/output/github-snake.svg" />
+</picture>
