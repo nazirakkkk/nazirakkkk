@@ -20,9 +20,10 @@
   <img src="https://skillicons.dev/icons?i=python,cs,cpp,js,ts,react,html,css,c#,unity,docker,git,github,linux,figma,vscode&perline=9" />
 </div>
 
+
 <!-- Pacman -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nazirakkkk/nazirakkkk/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nazirakkkk/nazirakkkk/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/nazirakkkk/nazirakkkk/output/pacman-contribution-graph.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nazirakkkk/nazirakkkk/pacman-output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nazirakkkk/nazirakkkk/pacman-output/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/nazirakkkk/nazirakkkk/pacman-output/pacman-contribution-graph.svg">
 </picture>
